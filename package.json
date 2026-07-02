@@ -1,0 +1,22 @@
+{
+  "name": "azure-devops-workitem-client",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js client for the Azure DevOps REST API: fetch a Feature (with its Epic, Stories, and Tasks), a Story (with its Feature, Epic, and Tasks), a Backlog (with each item's parent/children), or run a raw WIQL query — all returned as JSON.",
+  "main": ".github/skills/azure-devops-workitems/azure-devops-client.js",
+  "bin": {
+    "azure-devops-client": "./.github/skills/azure-devops-workitems/azure-devops-client.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node ./.github/skills/azure-devops-workitems/azure-devops-client.js",
+    "test": "node ./.github/skills/azure-devops-workitems/test.js",
+    "skill:query": "node ./.github/skills/azure-devops-workitems/scripts/query-workitems.js",
+    "skill:feature": "node ./.github/skills/azure-devops-workitems/scripts/get-feature.js",
+    "skill:story": "node ./.github/skills/azure-devops-workitems/scripts/get-story.js",
+    "skill:backlogs": "node ./.github/skills/azure-devops-workitems/scripts/list-backlogs.js",
+    "skill:backlog": "node ./.github/skills/azure-devops-workitems/scripts/get-backlog.js"
+  },
+  "license": "MIT"
+}
